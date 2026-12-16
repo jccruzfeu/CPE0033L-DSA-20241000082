@@ -8,7 +8,7 @@ PSEUDOCODE: compute_refined_metric()
 5. COMPUTE average = total / count
 6. FIND maximum = largest value in _data
 7. RETURN {"average": average, "maximum": maximum}
-8. END
+8. ENDadsaf
 """
 
 
