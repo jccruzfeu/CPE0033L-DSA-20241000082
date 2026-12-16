@@ -5,6 +5,7 @@
 
 ## AI Disclosure & Verification
 Used AI to help format the draft structure and commit workflow; checked that files and paths match `Module1_Subtopic1/`.
+Output:
 Overflow: Maximum capacity (7) reached. Cannot insert 80.
 === LabGearADT Output ===
 Name     : Cruz, Johann Summer C.
